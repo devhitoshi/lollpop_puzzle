@@ -9,7 +9,7 @@ published: false
 <!--
 下書き（Zenn 投稿用）。画像は docs/articles/images/ にある。Zenn に上げるときは画像をアップロードして URL を差し替える。
 事実の出典：scripts/gen_member_face.py、scripts/split_member_face.py、scripts/prepare_piece.py、js/config.js、js/field-physics.js、
-docs/handoff.md、claude-work/20260914_落ちものパズル制作/作業記録.md（第 11〜14 弾）、~/.claude/skills/agy-ask/SKILL.md
+docs/handoff.md、agent-work/20260914_落ちものパズル制作/作業記録.md（第 11〜14 弾）、~/.claude/skills/agy-ask/SKILL.md
 -->
 
 アイドルグループ「ろりぽっぷ!!!!!!!」の非公式ファンゲームとして、ツムツム風のなぞり消しパズル「!!!!!!! なぞってぽっぷ」を作り、ロリポップ！デプロイナウで公開しました。
